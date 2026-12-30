@@ -327,7 +327,7 @@ const boot=async()=>{
 const REM='metas2027-lembrar',BK='metas2027-backup';
 const settle=()=>{if(!store(REM))store(REM,shift(today(),30));navigator.storage?.persist?.().catch(()=>{})};
 const UA=navigator.userAgent,IOS=/iPhone|iPad|iPod/.test(UA)||/Macintosh/.test(UA)&&navigator.maxTouchPoints>1,INAPP=/Instagram|FBAN|FBAV|musical_ly|TikTok/i.test(UA);
-const installed=()=>matchMedia('(display-mode:standalone)').matches||navigator.standalone===true;
+const installed=()=>location.protocol==='file:'||matchMedia('(display-mode:standalone)').matches||navigator.standalone===true;
 let installer=null;
 addEventListener('beforeinstallprompt',e=>{e.preventDefault();installer=e;if(up&&S.page==='ajustes')later()});
 addEventListener('appinstalled',()=>{installer=null;if(up&&S.page==='ajustes')later()});

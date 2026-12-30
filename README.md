@@ -2,16 +2,20 @@
 
 Planner gratuito para o ano de 2027: metas, hábitos, afazeres, diário, humor, calendário, cofrinho e mural dos sonhos.
 
-**Abrir o planner: https://gabrielschatzmannfreitas-cell.github.io/metas-2027/**
+Você responde cinco perguntas e ele fica com a sua cara. Não tem cadastro e funciona sem internet.
 
-Você responde cinco perguntas e ele fica com a sua cara. Não tem cadastro.
+## Como usar
+
+1. No computador, clique em **Code** e em **Download ZIP** no alto desta página.
+2. Extraia o ZIP em uma pasta que você não vai apagar, como Documentos.
+3. Abra o arquivo `index.html` no Chrome e crie um atalho ou favorito para ele.
 
 ## Para usar o ano inteiro
 
-- **Abra no Safari ou no Chrome.** Se o link abriu dentro do Instagram, use o menu do canto para abrir no navegador antes de começar.
-- **Instale como app.** No iPhone, toque em Compartilhar e em Adicionar à Tela de Início, e preencha o planner por lá. No Android e no computador, use a opção Instalar do navegador. Depois disso, ele funciona sem internet.
+- **Abra sempre no mesmo navegador.** O planner lembra tudo entre um dia e outro, mas outro navegador começa vazio.
+- **Não use janela anônima.** Ela apaga tudo ao fechar.
 - **Faça backup.** Em Ajustes, toque em Baixar backup. O planner lembra você uma vez por mês.
-- **Trocou de aparelho?** Baixe o backup no antigo e restaure no novo. Os aparelhos não sincronizam sozinhos.
+- **Trocou de computador?** Baixe o backup no antigo e restaure no novo. Os aparelhos não sincronizam sozinhos.
 
 ## Seus dados
 
