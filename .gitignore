@@ -1,0 +1,5 @@
+# dados pessoais e arquivos locais
+backup*.json
+metas2027-backup*.json
+testes/
+skrs
